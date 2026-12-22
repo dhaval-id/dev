@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="960" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090914"/>
+      <stop offset="50%" stop-color="#110C24"/>
+      <stop offset="100%" stop-color="#06141F"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.35"/>
+      <stop offset="60%" stop-color="#22D3EE" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#090914" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stroke1" x1="120" y1="120" x2="840" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="600" fill="url(#bg1)"/>
+  <rect width="960" height="600" fill="url(#glow1)"/>
+  <g opacity="0.16" stroke="#94A3B8" stroke-width="1">
+    <path d="M0 100H960M0 200H960M0 300H960M0 400H960M0 500H960"/>
+    <path d="M160 0V600M320 0V600M480 0V600M640 0V600M800 0V600"/>
+  </g>
+  <!-- Browser Automation Window -->
+  <rect x="130" y="96" width="460" height="310" rx="18" fill="#0F0F1E" stroke="url(#stroke1)" stroke-opacity="0.65" stroke-width="1.5"/>
+  <rect x="130" y="96" width="460" height="40" rx="18" fill="#17172C"/>
+  <circle cx="158" cy="116" r="5" fill="#EF4444" fill-opacity="0.8"/>
+  <circle cx="176" cy="116" r="5" fill="#F59E0B" fill-opacity="0.8"/>
+  <circle cx="194" cy="116" r="5" fill="#22D3EE" fill-opacity="0.9"/>
+  <rect x="230" y="108" width="240" height="16" rx="8" fill="#090914" stroke="#8B5CF6" stroke-opacity="0.4"/>
+  <!-- Form Steps inside Playwright frame -->
+  <rect x="164" y="164" width="210" height="18" rx="6" fill="#1E1B3A"/>
+  <rect x="164" y="198" width="392" height="36" rx="8" fill="#0A0A16" stroke="#8B5CF6" stroke-opacity="0.45"/>
+  <rect x="178" y="211" width="140" height="10" rx="5" fill="#A855F7" fill-opacity="0.7"/>
+  <rect x="164" y="248" width="392" height="36" rx="8" fill="#0A0A16" stroke="#22D3EE" stroke-opacity="0.45"/>
+  <rect x="178" y="261" width="190" height="10" rx="5" fill="#22D3EE" fill-opacity="0.7"/>
+  <rect x="164" y="308" width="160" height="44" rx="10" fill="url(#stroke1)" fill-opacity="0.85"/>
+  <rect x="196" y="325" width="96" height="10" rx="5" fill="#070711"/>
+  <!-- Verified Check Badge -->
+  <circle cx="516" cy="330" r="24" fill="#22D3EE" fill-opacity="0.16" stroke="#22D3EE" stroke-width="2"/>
+  <path d="M506 330L513 337L527 323" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- PDF Verification Floating Card -->
+  <rect x="550" y="210" width="275" height="190" rx="16" fill="#121226" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="1.5"/>
+  <rect x="576" y="238" width="54" height="66" rx="8" fill="#1C1838" stroke="#A855F7" stroke-width="1.5"/>
+  <path d="M590 264H616M590 276H616M590 288H608" stroke="#A855F7" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="648" y="244" width="148" height="12" rx="6" fill="#E2E8F0" fill-opacity="0.8"/>
+  <rect x="648" y="266" width="110" height="10" rx="5" fill="#94A3B8" fill-opacity="0.5"/>
+  <rect x="648" y="286" width="90" height="10" rx="5" fill="#22D3EE" fill-opacity="0.7"/>
+  <!-- Telemetry Pulse Line -->
+  <path d="M576 352H620L636 328L652 368L670 338L686 352H796" stroke="#22D3EE" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Alert & Cron Relay Node -->
+  <rect x="210" y="438" width="540" height="74" rx="14" fill="#0D0D1C" stroke="#8B5CF6" stroke-opacity="0.45"/>
+  <circle cx="254" cy="475" r="14" fill="#8B5CF6" fill-opacity="0.25" stroke="#A855F7" stroke-width="2"/>
+  <circle cx="254" cy="475" r="5" fill="#A855F7"/>
+  <path d="M276 475H400" stroke="#A855F7" stroke-opacity="0.6" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="424" cy="475" r="14" fill="#22D3EE" fill-opacity="0.2" stroke="#22D3EE" stroke-width="2"/>
+  <circle cx="424" cy="475" r="5" fill="#22D3EE"/>
+  <path d="M446 475H570" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="2" stroke-dasharray="6 6"/>
+  <rect x="592" y="457" width="130" height="36" rx="10" fill="#181832" stroke="#22D3EE" stroke-opacity="0.5"/>
+  <rect x="614" y="470" width="86" height="10" rx="5" fill="#22D3EE" fill-opacity="0.8"/>
+</svg>

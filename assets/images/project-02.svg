@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="960" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070713"/>
+      <stop offset="55%" stop-color="#140B29"/>
+      <stop offset="100%" stop-color="#091322"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="52%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#06B6D4" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#070713" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line2" x1="180" y1="140" x2="780" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="600" fill="url(#bg2)"/>
+  <rect width="960" height="600" fill="url(#glow2)"/>
+  <!-- Orbital Multi-Region Rings -->
+  <circle cx="480" cy="300" r="215" stroke="#8B5CF6" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="8 8"/>
+  <circle cx="480" cy="300" r="145" stroke="#22D3EE" stroke-opacity="0.3" stroke-width="1.5"/>
+  <!-- HubDB Matrix Core -->
+  <rect x="330" y="180" width="300" height="240" rx="20" fill="#0E0E20" stroke="url(#line2)" stroke-width="1.8"/>
+  <rect x="330" y="180" width="300" height="44" rx="20" fill="#181533"/>
+  <rect x="356" y="197" width="110" height="10" rx="5" fill="#A855F7"/>
+  <circle cx="598" cy="202" r="6" fill="#22D3EE"/>
+  <!-- HubDB Rows -->
+  <g>
+    <rect x="356" y="244" width="248" height="32" rx="8" fill="#15152C" stroke="#8B5CF6" stroke-opacity="0.35"/>
+    <rect x="370" y="256" width="76" height="8" rx="4" fill="#CBD5E1" fill-opacity="0.8"/>
+    <rect x="466" y="256" width="54" height="8" rx="4" fill="#22D3EE"/>
+    <rect x="542" y="254" width="44" height="12" rx="6" fill="#8B5CF6" fill-opacity="0.5"/>
+    <rect x="356" y="290" width="248" height="32" rx="8" fill="#15152C" stroke="#22D3EE" stroke-opacity="0.35"/>
+    <rect x="370" y="302" width="90" height="8" rx="4" fill="#CBD5E1" fill-opacity="0.8"/>
+    <rect x="478" y="302" width="42" height="8" rx="4" fill="#A855F7"/>
+    <rect x="542" y="300" width="44" height="12" rx="6" fill="#22D3EE" fill-opacity="0.45"/>
+    <rect x="356" y="336" width="248" height="32" rx="8" fill="#15152C" stroke="#8B5CF6" stroke-opacity="0.35"/>
+    <rect x="370" y="348" width="66" height="8" rx="4" fill="#CBD5E1" fill-opacity="0.8"/>
+    <rect x="456" y="348" width="64" height="8" rx="4" fill="#22D3EE"/>
+    <rect x="542" y="346" width="44" height="12" rx="6" fill="#8B5CF6" fill-opacity="0.5"/>
+  </g>
+  <!-- Multi-Region Satellite Cards -->
+  <g>
+    <rect x="115" y="128" width="155" height="92" rx="14" fill="#101024" stroke="#A855F7" stroke-opacity="0.6"/>
+    <circle cx="145" cy="158" r="10" fill="#A855F7" fill-opacity="0.25" stroke="#A855F7"/>
+    <rect x="166" y="153" width="76" height="10" rx="5" fill="#F8FAFC" fill-opacity="0.8"/>
+    <rect x="135" y="182" width="115" height="8" rx="4" fill="#94A3B8" fill-opacity="0.5"/>
+    <rect x="135" y="198" width="80" height="8" rx="4" fill="#22D3EE" fill-opacity="0.7"/>
+    <path d="M270 184L330 230" stroke="url(#line2)" stroke-width="2" stroke-dasharray="5 5"/>
+  </g>
+  <g>
+    <rect x="690" y="128" width="155" height="92" rx="14" fill="#101024" stroke="#22D3EE" stroke-opacity="0.6"/>
+    <circle cx="720" cy="158" r="10" fill="#22D3EE" fill-opacity="0.25" stroke="#22D3EE"/>
+    <rect x="741" y="153" width="76" height="10" rx="5" fill="#F8FAFC" fill-opacity="0.8"/>
+    <rect x="710" y="182" width="115" height="8" rx="4" fill="#94A3B8" fill-opacity="0.5"/>
+    <rect x="710" y="198" width="85" height="8" rx="4" fill="#A855F7" fill-opacity="0.7"/>
+    <path d="M690 184L630 230" stroke="url(#line2)" stroke-width="2" stroke-dasharray="5 5"/>
+  </g>
+  <g>
+    <rect x="115" y="384" width="155" height="92" rx="14" fill="#101024" stroke="#22D3EE" stroke-opacity="0.6"/>
+    <rect x="135" y="408" width="105" height="10" rx="5" fill="#22D3EE" fill-opacity="0.8"/>
+    <rect x="135" y="432" width="115" height="8" rx="4" fill="#94A3B8" fill-opacity="0.5"/>
+    <rect x="135" y="448" width="72" height="8" rx="4" fill="#A855F7" fill-opacity="0.7"/>
+    <path d="M270 420L330 370" stroke="url(#line2)" stroke-width="2" stroke-dasharray="5 5"/>
+  </g>
+  <g>
+    <rect x="690" y="384" width="155" height="92" rx="14" fill="#101024" stroke="#A855F7" stroke-opacity="0.6"/>
+    <rect x="710" y="408" width="96" height="10" rx="5" fill="#A855F7" fill-opacity="0.8"/>
+    <rect x="710" y="432" width="115" height="8" rx="4" fill="#94A3B8" fill-opacity="0.5"/>
+    <rect x="710" y="448" width="88" height="8" rx="4" fill="#22D3EE" fill-opacity="0.7"/>
+    <path d="M690 420L630 370" stroke="url(#line2)" stroke-width="2" stroke-dasharray="5 5"/>
+  </g>
+</svg>

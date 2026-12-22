@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update the Sitemap URL below after deploying to your GitHub Pages domain
+Sitemap: https://your-github-username.github.io/your-repo-name/sitemap.xml

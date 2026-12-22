@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="ogBg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05050A"/>
+      <stop offset="50%" stop-color="#120B24"/>
+      <stop offset="100%" stop-color="#05131E"/>
+    </linearGradient>
+    <linearGradient id="ogText" x1="100" y1="200" x2="1000" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#ogBg)"/>
+  <circle cx="950" cy="140" r="240" fill="#8B5CF6" fill-opacity="0.16"/>
+  <circle cx="240" cy="520" r="220" fill="#22D3EE" fill-opacity="0.12"/>
+  <rect x="64" y="64" width="1072" height="502" rx="28" stroke="#8B5CF6" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="110" y="190" fill="#22D3EE" font-family="sans-serif" font-size="22" font-weight="600" letter-spacing="6">WEB DEVELOPER • 7+ YEARS EXPERIENCE</text>
+  <text x="110" y="295" fill="url(#ogText)" font-family="sans-serif" font-size="76" font-weight="800" letter-spacing="-1">DHAVAL PRAJAPATI</text>
+  <text x="110" y="370" fill="#CBD5E1" font-family="sans-serif" font-size="32" font-weight="400">I build digital experiences that make an impact.</text>
+  <text x="110" y="475" fill="#94A3B8" font-family="sans-serif" font-size="22">PHP • WordPress • HubSpot CMS • Shopify • JavaScript • Node.js • Playwright</text>
+</svg>

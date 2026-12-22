@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="960" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060711"/>
+      <stop offset="50%" stop-color="#100D26"/>
+      <stop offset="100%" stop-color="#071520"/>
+    </linearGradient>
+    <linearGradient id="bridge3" x1="200" y1="300" x2="760" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="600" fill="url(#bg3)"/>
+  <circle cx="480" cy="300" r="240" fill="#8B5CF6" fill-opacity="0.08"/>
+  <circle cx="480" cy="300" r="170" stroke="url(#bridge3)" stroke-opacity="0.25" stroke-dasharray="10 10"/>
+  <!-- Left Card: Payment Gateway Node -->
+  <rect x="110" y="170" width="250" height="260" rx="20" fill="#0F0F21" stroke="#8B5CF6" stroke-opacity="0.65" stroke-width="1.6"/>
+  <rect x="138" y="205" width="194" height="114" rx="14" fill="url(#bridge3)" fill-opacity="0.18" stroke="#A855F7" stroke-opacity="0.5"/>
+  <rect x="158" y="230" width="38" height="26" rx="6" fill="#22D3EE" fill-opacity="0.75"/>
+  <rect x="158" y="276" width="144" height="10" rx="5" fill="#F8FAFC" fill-opacity="0.8"/>
+  <rect x="158" y="294" width="84" height="8" rx="4" fill="#94A3B8" fill-opacity="0.6"/>
+  <rect x="138" y="346" width="120" height="12" rx="6" fill="#A855F7" fill-opacity="0.75"/>
+  <rect x="138" y="372" width="170" height="10" rx="5" fill="#94A3B8" fill-opacity="0.4"/>
+  <rect x="138" y="392" width="140" height="10" rx="5" fill="#22D3EE" fill-opacity="0.6"/>
+  <!-- Center Security & Webhook Relay -->
+  <path d="M360 300H600" stroke="url(#bridge3)" stroke-width="3"/>
+  <path d="M360 265C420 265 440 300 480 300C520 300 540 265 600 265" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="6 6"/>
+  <path d="M360 335C420 335 440 300 480 300C520 300 540 335 600 335" stroke="#A855F7" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="6 6"/>
+  <polygon points="480,235 536,267 536,333 480,365 424,333 424,267" fill="#13132B" stroke="url(#bridge3)" stroke-width="2"/>
+  <path d="M466 300L476 310L498 288" stroke="#22D3EE" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Right Card: CRM Sync Ledger -->
+  <rect x="600" y="170" width="250" height="260" rx="20" fill="#0F0F21" stroke="#22D3EE" stroke-opacity="0.65" stroke-width="1.6"/>
+  <rect x="628" y="204" width="120" height="14" rx="7" fill="#22D3EE" fill-opacity="0.8"/>
+  <rect x="628" y="238" width="194" height="44" rx="10" fill="#161630" stroke="#8B5CF6" stroke-opacity="0.4"/>
+  <circle cx="652" cy="260" r="8" fill="#22D3EE"/>
+  <rect x="672" y="255" width="118" height="10" rx="5" fill="#E2E8F0" fill-opacity="0.8"/>
+  <rect x="628" y="296" width="194" height="44" rx="10" fill="#161630" stroke="#22D3EE" stroke-opacity="0.4"/>
+  <circle cx="652" cy="318" r="8" fill="#A855F7"/>
+  <rect x="672" y="313" width="102" height="10" rx="5" fill="#E2E8F0" fill-opacity="0.8"/>
+  <rect x="628" y="354" width="194" height="44" rx="10" fill="#161630" stroke="#8B5CF6" stroke-opacity="0.4"/>
+  <circle cx="652" cy="376" r="8" fill="#22D3EE"/>
+  <rect x="672" y="371" width="130" height="10" rx="5" fill="#E2E8F0" fill-opacity="0.8"/>
+</svg>
