@@ -70,6 +70,14 @@
   const heroHeadline = document.querySelector('.hero-headline');
   const heroChars = splitTextIntoChars(heroHeadline);
 
+  // Set initial hidden animation state before preloader reveals the hero
+  if (hasGSAP && !prefersReducedMotion) {
+    if (heroChars.length) {
+      window.gsap.set(heroChars, { yPercent: 110, opacity: 0, rotateX: -35 });
+    }
+    window.gsap.set('.hero-animate', { y: 28, opacity: 0 });
+  }
+
   let heroPlayed = false;
   function playHeroEntrance() {
     if (heroPlayed) return;
@@ -82,22 +90,34 @@
     const tl = window.gsap.timeline({ defaults: { ease: 'power4.out' } });
 
     if (heroChars.length) {
-      tl.fromTo(
-        heroChars,
-        { yPercent: 110, opacity: 0, rotateX: -35 },
-        { yPercent: 0, opacity: 1, rotateX: 0, duration: 0.9, stagger: 0.014 }
-      );
+      tl.to(heroChars, {
+        yPercent: 0,
+        opacity: 1,
+        rotateX: 0,
+        duration: 0.85,
+        stagger: 0.014,
+        clearProps: 'transform'
+      });
     }
 
-    tl.fromTo(
+    tl.to(
       '.hero-animate',
-      { y: 28, opacity: 0 },
-      { y: 0, opacity: 1, duration: 0.75, stagger: 0.09 },
-      '-=0.55'
+      {
+        y: 0,
+        opacity: 1,
+        duration: 0.72,
+        stagger: 0.08,
+        clearProps: 'transform'
+      },
+      '-=0.52'
     );
   }
 
+  let preloaderDone = false;
   function finishPreloader() {
+    if (preloaderDone) return;
+    preloaderDone = true;
+
     if (!preloader) {
       document.body.classList.remove('is-loading');
       playHeroEntrance();
@@ -107,9 +127,10 @@
     document.body.classList.remove('is-loading');
 
     if (hasGSAP && !prefersReducedMotion) {
+      window.gsap.delayedCall(0.26, playHeroEntrance);
       window.gsap.to(preloader, {
         yPercent: -100,
-        duration: 0.75,
+        duration: 0.72,
         ease: 'expo.inOut',
         onComplete: () => {
           preloader.classList.add('is-hidden');

@@ -73,6 +73,13 @@ body.menu-open {
   overflow: hidden;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  html.js-enabled body.is-loading .hero-headline,
+  html.js-enabled body.is-loading .hero-animate {
+    opacity: 0;
+  }
+}
+
 ::selection {
   background: rgba(124, 58, 237, 0.2);
   color: var(--text-primary);
